@@ -1,0 +1,6 @@
+config.php
+users.json
+uploads/
+.env
+vendor/
+pdf notes/
